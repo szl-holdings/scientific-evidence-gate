@@ -369,6 +369,20 @@ animation:orbit 13s linear infinite;pointer-events:none}
 .szl-table td small{display:block;color:#7fa4bc;margin-top:3px}
 .szl-pill{padding:6px 8px;border:1px solid #467c93;border-radius:999px}
 .szl-math-number{color:#62e9be;font-size:74px;font-weight:900;line-height:1.2}
+
+/* Compact viewports (<=800px): let the Gradio flex chain shrink instead of
+   forcing documentWidth to ~612px (LAP 70-N responsive fix).
+   min-width:0 is limited to the measured layout chain and the tablist
+   carriers; scroll containers, code/pre, inputs and buttons keep their
+   intrinsic sizing and scroll behavior (Kimi LAP70N condition 1). */
+@media (max-width: 800px) {
+  .gradio-container { max-width: 100% !important; }
+  main.contain, .wrap, .column, .block, .html-container { min-width: 0 !important; }
+  .tab-wrapper, [role=tablist] { flex-wrap: wrap !important; min-width: 0 !important; }
+  .prose, .szl-hero p, .szl-reason, .szl-caveat, .szl-outcome,
+  .szl-math-result, .szl-table-box { overflow-wrap: anywhere; }
+}
+
 @media(max-width:750px){.szl-hero{padding:24px}.szl-metrics{grid-template-columns:repeat(2,1fr)}.szl-table{font-size:10px}}
 """
 
