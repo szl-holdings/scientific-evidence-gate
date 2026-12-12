@@ -94,3 +94,10 @@ section 15) and, where noted, elsewhere.
   read, but a manifest may declare generous limits.
 - **Scientific validity.** No output of this tool establishes scientific
   truth, accuracy, safety, or fitness for use.
+
+## Reporting a Vulnerability
+
+Report suspected vulnerabilities privately to security@szlholdings.com,
+or via the GitHub private advisory form:
+
+https://github.com/szl-holdings/scientific-evidence-gate/security/advisories/new
