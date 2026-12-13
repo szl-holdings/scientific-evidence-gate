@@ -15,6 +15,16 @@ lookups, and it never starts a subprocess.
 Status: version 0.1.0, unreleased. License: NOASSERTION (no license has been
 chosen; see [License status](#license-status)).
 
+## Scope and data boundary
+
+This repository is a local command-line evidence gate for scientific artifacts. It checks a declared set of inputs, documents and checks, and reports what was examined, what ran and what could not be established.
+
+It establishes integrity within the declared scope and performance only for the one declared evaluation. It never establishes scientific validity and does not answer whether a conclusion is true. A receipt supports integrity, provenance and replayability; it does not establish scientific truth, accuracy, safety or fitness for use.
+
+The tool needs no network access unless a manifest or the `--live` flag asks for live citation lookups, and it never starts a subprocess. Its demo copies bundled synthetic fixtures into a new directory.
+
+Whether the repository is non-clinical is UNKNOWN. Any patient-data or PHI restrictions are also UNKNOWN.
+
 ## What it is, and what it is not
 
 The tool answers narrow questions about integrity and about a declared
