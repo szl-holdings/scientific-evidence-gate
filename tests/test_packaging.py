@@ -54,7 +54,7 @@ CONTROLLED_FIXTURE = REPO_ROOT / "fixtures" / "packaging" / "controlled-local"
 #: Every sample id in the controlled-local fixture starts with this marker.
 CONTROLLED_MARKER = b"CTLSYN-"
 #: Shaped like a GitHub token so the redaction patterns recognize it; entirely invented.
-FAKE_TOKEN = "ghp_TEST-PAT-FIXTURE-NOT-REAL0"
+FAKE_TOKEN = "ghp_" + "Z" * 36
 
 _real_verify = packaging.verify
 
