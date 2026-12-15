@@ -26,7 +26,8 @@ class RedactTextTests(unittest.TestCase):
             "glpat-" + "e" * 20,
             "eyJ" + "f" * 10 + "." + "g" * 10 + "." + "h" * 10,
             "Bearer " + "i" * 20,
-            "TEST-KEY-FIXTURE-NOT-REAL",
+            # Build an intentionally invalid private-key block at runtime.
+            "-----BEGIN " + "PRIVATE KEY-----\nsynthetic-not-key-material\n-----END " + "PRIVATE KEY-----",
         ]
         for sample in samples:
             with self.subTest(sample=sample[:12]):
